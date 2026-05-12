@@ -1,0 +1,385 @@
+/* =========================================================
+   DESIGN SYSTEM
+========================================================= */
+:root {
+
+
+  --brand-primary-color: #201d65;
+  --brand-secondary-color: #6366f1;
+  --brand-third-color: #22c55e;
+  --brand-fourth-color: #f59e0b;
+  --brand-accent-color: #06b6d4;
+
+  --bg-main: #f8fafc;
+  --bg-card: #e7f7f7;
+
+  --text-primary-color: #152642;
+  --text-secondary-color: #475569;
+  --text-muted-color: #94a3b8;
+  --text-focus-color: #4f46e5;
+  --text-highlighted-color: #22c55e;
+
+  --border-primary-color: #e2e8f0;
+  --border-secondary-color: #cbd5f5;
+  --border-muted-color: #e5e7eb;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+
+  --transition: 0.3s ease;
+
+
+
+}
+/* ========================================
+   DARK THEME
+   ===========================================*/
+
+[data-theme="dark"] {
+
+  --bg-main: #0f172a;
+  --bg-card: #1e293b;
+
+  --text-primary-color: #f1f5f9;
+  --text-secondary-color: #cbd5e1;
+
+  --brand-primary-color: #4af9ff;
+
+  --border-primary-color: #334155;
+
+}
+
+[data-theme="dark"] table tbody tr:nth-child(n+2):nth-child(odd) {
+  background: #ffffff;
+}
+
+[data-theme="dark"] table tbody tr:nth-child(n+2):nth-child(even) {
+  background: #ccf5f1; /* light sea green */
+} 
+
+[data-theme="dark"] tbody td {
+  color: #0f172a;
+}
+
+/* ================================================================*/
+
+
+
+/* =========================================================
+   GLOBAL BASE
+========================================================= */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg-main);
+  color: var(--text-primary-color);
+}
+
+/* =========================================================
+        HEADER IMAGE
+  =======================================================*/
+
+header {
+  background: url("/images/img4.png");
+  background-size: cover;
+  background-position: center;
+}
+
+/* =========================================================
+   BUTTON SYSTEM
+========================================================= */
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--brand-primary-color);
+  color: white;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+button:hover {
+  background: var(--brand-secondary-color);
+}
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--bg-card);
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--border-primary-color);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 16px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text-primary-color);
+}
+
+nav a:hover {
+  color: var(--brand-primary-color);
+}
+
+/* =========================================================
+   HERO SECTION
+========================================================== */
+
+.hero {
+  height: 100vh;
+  min-height: 750px;
+  max-height: 1000px;
+
+  background: url("/images/img1.png");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* =========================================================
+   PAGE
+========================================================= */
+.page {
+  padding: 20px;
+}
+
+/* =========================================================
+   CARD SYSTEM
+========================================================= */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  width: 250px;
+  background: var(--bg-card);
+  padding: 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-primary-color);
+  text-align: center;
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+}
+
+
+/* =========================================================
+   FAQ CARD CONTAINER
+ =========================================================*/
+
+.faq-card {
+  width: 100%;
+  background: var(--brand-primary-color);
+  color: white;
+  padding: 30px;
+  margin-top: 40px;
+  border-radius: 10px;
+}
+
+.faq-card hr {
+  border: 0;
+  border-top: 1px solid white;
+  margin: 10px 0;
+}
+
+.faq-card p {
+  margin: 10px 0;
+}
+
+.faq-card h2,
+.faq-card p {
+  color: #ffffff;
+}
+
+/* =========================================================
+   FORM
+========================================================= */
+.form-container {
+  max-width: 400px;
+  margin: auto;
+  background: var(--bg-card);
+  padding: 20px;
+  border-radius: var(--radius-md);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-primary-color);
+
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   TABLE
+========================================================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  padding: 10px;
+  border: 1px solid var(--border-primary-color);
+}
+
+table tbody tr:nth-child(odd) {
+  background: #f1f5f9;
+}
+
+table tbody tr:nth-child(even) {
+  background: #ffffff;
+}
+
+table tbody tr:hover {
+  background: #e0f2fe;
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+  background: var(--bg-card);
+  padding: 40px 20px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+/*  ========================================================================== */
+
+/* ============================================================*/
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.footer-container div {
+  margin: 10px;
+}
+
+footer a {
+  text-decoration: none;
+  color: var(--text-primary-color);
+  display: block;
+  margin-top: 5px;
+}
+
+footer a:hover {
+  color: var(--brand-primary-color);
+}
+/* ==================================================================*/
+
+
+/* =========================================================
+   UI ENHANCEMENTS
+========================================================= */
+
+/* Smooth transitions everywhere */
+* {
+  transition: var(--transition);
+}
+
+/* Hover depth effect */
+.card {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.card:hover {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Better headings */
+h1, h2 {
+  color: var(--brand-primary-color);
+}
+
+/* Footer enhancement */
+footer {
+  border-top: 1px solid var(--border-primary-color);
+}
+
+/* Navbar improvement */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Hamburger button */
+.menu-toggle {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    background: var(--bg-card);
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    padding: 10px;
+  }
+
+  nav ul.open {
+    display: flex;
+  }
+}
+
+/* COURSE HOVER DETAILS */
+.card p,
+.card ul {
+  display: none;
+}
+
+.card:hover p,
+.card:hover ul {
+  display: block;
+}
+
+.card ul {
+  text-align: left;
+}
+
+/* CONTACT LINKS */
+.card a {
+  display: block;
+  margin-top: 8px;
+  text-decoration: none;
+  color: var(--brand-primary-color);
+}
+
+.card a:hover {
+  color: var(--brand-accent-color);
+}
+
+
